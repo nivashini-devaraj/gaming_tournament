@@ -1,0 +1,466 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <!--Font Family: ROBOTO-->
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
+   
+    <!-- Bootstrap CSS CDN -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <!--Responsive navbar-->   
+    <nav class="navbar navbar-expand-lg nav-background">
+        <div class="container-fluid">
+        <a class="navbar-brand d-flex align-items-center" href="">
+            <img src="images/logo.png" class="me-2" alt="Logo" style="height: 100px;">
+        </a>
+
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
+            aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+
+       
+        <div class="collapse navbar-collapse" id="navbarNav">  
+            <ul class="navbar-nav w-100">
+                <li class="nav-item flex-fill text-center"><a class="nav-link active" href="index.html">Home</a></li>            
+                <li class="nav-item flex-fill text-center"><a class="nav-link" href="tournaments.html">Tournaments</a></li>            
+                <li class="nav-item flex-fill text-center"><a class="nav-link" href="" data-bs-toggle="modal" data-bs-target="#pricingModal">Pricing</a></li>
+                <li class="nav-item flex-fill text-center"><a class="nav-link" href="about.html">About Us</a></li>
+                <li class="nav-item flex-fill text-center"><a class="nav-link login-nav" href="" data-bs-toggle="modal" data-bs-target="#authModal">Login</a></li>
+
+            </ul>
+        </div>
+        </div>
+        
+    </nav>
+    <!--Login Modal-->
+    <div class="modal fade" id="authModal" tabindex="-1" >
+    <div class="modal-dialog modal-lg">
+        <div class="modal-content">
+            <!-- Modal Header-->
+            <div class="modal-header">                       
+            </div>
+            <!-- Modal Body -->
+            <div class="modal-body login-modal-wrapper">
+                <div class="imagewrapper">
+                    <img src="images/download (10).jpeg" alt="image" class="login-modal-wrapper-img">
+                </div>
+               <div class="logindetails-wrapper">
+                <div class="main-tabbuttons">
+                    <h4 class="main-tabactive" id="login">Login</h4>
+                    <h4 id="signup">Sign Up</h4>
+                </div>        
+                <!--Login form-->
+                <div id="login-form" class="login-form" >
+                    <form>                      
+                        <input type="text" class="form-control" placeholder="Enter Your User Name /Email Id">
+                        <input type="password" class="form-control" placeholder="Enter Your Password">                        
+                        <input type="checkbox"> Remember Me                    
+                        <button type="button" class="btn btn-primary login-form-button">Login</button>
+                    </form>
+                    <a href="" class="forgot-password-align">Forgot Password?</a> 
+                    <div class="w-100 d-flex align-items-center justify-content-center gap-2">
+                        <div class="line_singin"></div>
+                        <p class="sigin_linealign m-0 px-2">OR</p>
+                        <div class="line_singin"></div>
+                    </div>
+                    <div class="othersigninoptions">
+                        <a href="https://mail.google.com/mail/"><img src="images/image 13.png"></a>
+                        <a href="https://www.facebook.com/"><img src="images/image.png"></a>
+                        <a href="https://in.linkedin.com/"><img src="images/image 9.png"></a>
+                    </div>
+                    <p>Need an Account? 
+                        <span id="signup-btn" style="color: blueviolet;">Sign Up</span>
+                    </p>
+                   
+                </div>
+                <!--Signup Form-->
+                <div id="signup-form" class="sigin-form">
+                    <form>
+                        <input type="text" class="form-control" placeholder="Enter Your Name">
+                        <input type="number" class="form-control" placeholder="Enter Your Phone Number">
+                        <input type="email" class="form-control" placeholder="Enter Your Email ">
+                        <input type="password" class="form-control" placeholder="Enter your Password">
+                        <button type="button" class="btn btn-primary login-form-button">Signup</button>
+                    </form>
+                        <div class="w-100 d-flex align-items-center justify-content-center gap-2">
+                            <div class="line_singin"></div>
+                            <p class="sigin_linealign m-0 px-2">OR Sign Up With</p>
+                            <div class="line_singin"></div>
+                        </div>
+                        <div class="othersigninoptions">
+                            <a href="https://mail.google.com/mail/"><img src="images/image 13.png"></a>
+                            <a href="https://www.facebook.com/"><img src="images/image.png"></a>
+                            <a href="https://in.linkedin.com/"><img src="images/image 9.png"></a>
+                        </div>
+                        <p>Already a User?
+                             <span id="login-btn" style="color: blueviolet;">Sign In</span></p>
+                    
+                </div>
+               </div>
+            </div>
+        </div>
+    </div>
+    </div>   
+    <!--Pricing Modal-->
+    <div class="modal fade" id="pricingModal" tabindex="-1" >
+    <div class="modal-dialog modal-lg">
+        <div class="modal-content">
+
+            <!-- Modal Header-->
+            <div class="modal-header">                      
+            </div>
+            <!-- Modal Body -->
+            <div class="modal-body pricingmodal-body">
+                <h2>Contact Us</h2>
+                <h3> We serve tournaments, from large to small!</h3>
+                <h3>Contact us now for pricing for your tournament</h3>  
+                <a href="mailto:pricing@skillsphereclub.com">pricing@skillsphereclub.com</a>
+            </div>
+        </div>
+    </div>
+    </div> 
+
+   <div class="slideshow">
+        <div class="mainslide mainslide1">
+            <div class="content">
+                <h3>Join the Ultimate Online Gaming Tournament!</h3>
+                <h5>Compete with top players, win exciting prizes, and 
+                    showcase your skills. Register now and secure your spot!
+                </h5>
+            </div>
+        </div>
+        <div class="mainslide mainslide2">
+            <div class="content">
+                <h3>Join the most exciting tournaments from anywhere in the world.</h3>
+                <h5>From casual competitions to championship-level events, 
+                    find your tournament and register in just a few clicks.
+                </h5>
+            </div>
+        </div>
+
+         <a href="" class=" action-btn btn register-btn">Register Now</a>
+    </div>
+
+    <div class="homepage-contentwrapper">       
+        <div class="black-border">
+            <h2>"Find the Right Tournament for You"</h2>
+            <h5>Browse by category, skill level, or region. Whether you're 
+                into gaming, sports, or academics—we have something for 
+                everyone.
+            </h5>            
+            <div class="right-tournamentcontainer">                
+                <div class="right-tournamentitem">
+                    <h4>Sports</h4>
+                    <div class="tournament-details">
+                        <img src="images/Chess_com - Play Chess Online - Free Games.jpeg" alt="image">
+                        <h4>Enter Sports Zone</h4>
+                    </div>                    
+                </div>
+                <div class="right-tournamentitem">
+                    <h4>Quiz & Academics</h4>
+                    <div class="tournament-details">
+                        <img src="images/download (2).jpeg" alt="image">
+                        <h4>Challenge Your Mind</h4>
+                    </div>
+                </div>
+                <div class="right-tournamentitem">
+                    <h4>Creative Challenges</h4>
+                    <div class="tournament-details">
+                        <img src="images/Google I_O_ Helping Developers Push Technological Boundaries.jpeg" alt="image">
+                        <h4>Show Your Creativity</h4>
+                    </div>
+                </div>
+                <div class="right-tournamentitem">
+                    <h4>Racing Games</h4>
+                    <div class="tournament-details">
+                        <img src="images/download (9).jpeg" alt="image">
+                        <h4>Race to Victory</h4>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+         <div class="black-border">
+            <div class="rewards-container">
+                <div>
+                    <h4>Rewards</h4>
+                    <div>
+                        <p class="place-text">1st Place Champion:</p>
+                        <p>Reward: Rs.20,000 Cash Prize + Trophy</p>
+                        <p>Bonus: Exclusive Gold Badge on Profile</p>
+                        <p>Tagline: “Crowned Champion of the Arena”</p>
+                    </div>
+                    <div>
+                        <p class="place-text">2nd Place Champion:</p>
+                        <p>Reward: Rs.10,000 Cash + Silver Medal</p>
+                        <p>Bonus: Exclusive Gold Badge on Profile</p>
+                        <p>Tagline: “Crowned Champion of the Arena”</p>
+                    </div>
+                    <div>
+                        <p class="place-text">3rd Place Champion:</p>
+                        <p>Reward: Rs.5,000 Cash Prize + Trophy</p>
+                        <p>Bonus: Exclusive Gold Badge on Profile</p>
+                        <p>Tagline: “Crowned Champion of the Arena”</p>
+                    </div>
+                </div>
+
+
+                <div>
+                    <div id="rewardsCarousel" class="carousel slide carousel-fade" data-bs-ride="carousel">
+                   
+                    <div class="carousel-inner">
+                        <div class="carousel-item active">
+                            <div class="rewards-slide1">
+                                <img src="images/trophy1 (1).png" alt="trophy" class="rewards-slide-img">
+                                <img src="images/First_Place_Medal_Clipart_Vector__First_Place_Golden_Medal_For_Sport_Podium_Winner__Medal_Clipart__Ceremony__Achievement_PNG_Image_For_Free_Download-removebg-previ.png" alt="medal" class="rewards-medal">
+                                <h3>1st Place - Rs. 20,000 + Trophy</h3>
+                                <h5>Exclusive Champion Badge + Cash Prize</h5>
+                            </div>
+                        </div>
+
+                        <div class="carousel-item">
+                             <div class="rewards-slide2">
+                                <img src="images/trophy1 (2).png" alt="trophy"  class="rewards-slide-img">
+                                <img src="images/download-removebg-preview.png" alt="medal" class="rewards-medal">
+                                <h3>2nd Place - Rs. 20,000 + Trophy</h3>
+                                <h5>Exclusive Champion Badge + Cash Prize</h5>
+                            </div>
+                        </div>
+
+                        <div class="carousel-item">
+                             <div class="rewards-slide3">
+                                <img src="images/3rd_Place_Award_Trophy_-_Personalized_Engraving-removebg-preview.png" alt="trophy"  class="rewards-slide-img">
+                                <img src="images/download__1_-removebg-preview.png" alt="medal" class="rewards-medal">
+                                <h3>3rd Place - Rs. 20,000 + Trophy</h3>
+                                <h5>Exclusive Champion Badge + Cash Prize</h5>
+                            </div>
+                        </div>
+                    </div>
+                    </div>
+                </div>
+
+             
+                <div class="awards-contianer">
+                    <img src="images/Frame 14.png" alt="image">
+                    <h4>Top 10 Finalists</h4>
+                    <p>Reward: Digital Certificate + Exclusive Badge</p>
+                    <p>Bonus: Mention on Hall of Fame Page</p>
+                    <p>Tagline: “Among the elite competitors”</p>
+                </div>
+                <div class="awards-contianer">
+                    <img src="images/Crown Awards MVP Trophy - 6_ Gold Star MVP Recognition Trophies.jpeg" alt="image">
+                    <h4>MVP of the Tournament</h4>
+                    <p>Reward: Special In-Game Item or Boost</p>
+                    <p>Bonus: Profile Highlight</p>
+                    <p>Tagline: “Most Valuable Player of the week”</p>
+                </div>
+                <div class="awards-contianer">
+                    <img src="images/LiveGoodTour.jpeg" alt="image">
+                    <h4>Random Draw Winners</h4>
+                    <p>Reward: Swag Pack (T-shirt, Stickers, Mousepad)</p>
+                    <p>Bonus: Entry into exclusive mini-tournament</p>
+                    <p>Tagline: “Because luck favors the bold”</p>
+                </div>
+                <div class="awards-contianer">
+                    <img src="images/Frame 17.png" alt="image">
+                    <h4>Participation Rewards</h4>
+                    <p>Reward: Official Participation Certificate (Downloadable)</p>
+                    <p>Bonus: 10 Loyalty Points</p>
+                    <p>Tagline: “Every competitor counts”</p>
+                </div>
+            </div>
+         </div>
+
+         <div class="chess-champions-container">
+            <h2>Chess Tournament Champions - 2024</h2>
+            <p>Meet the minds that ruled the board last year in our biggest chess tournaments!</p>
+            <div class="chess-champions-grid">
+                <div class="champions-innerflex">
+                    <img src="images/Frame 19.png" alt="player image">
+                    <h5>Gukesh Dommaraju</h5>
+                    <p>FIDE Rating: 2787</p>
+                    <p>Age: 18</p>
+                </div>
+                <div>
+                    <p class="mb-4">Achievements:</p>
+                    <p>Reigning World Chess Champion (2024), youngest in history at 18 years and 195 days.</p>
+                    <p>Winner of the 2024 Candidates Tournament.</p>
+                    <p>Gold medalist at the 2024 Chess Olympiad.</p>
+                    <p>Known for exceptional calculation skills and composure under pressure.</p>
+                </div>
+            </div>
+             <div class="chess-champions-grid-reverse">
+                <div>
+                    <p class="mb-4">Achievements:</p>
+                    <p>Ranked world number 4 as of April 2024.</p>
+                    <p>Notable victories in our League.</p>
+                    <p>Consistent top-tier performances in international tournaments.</p>
+                </div>
+                  <div class="champions-innerflex">
+                    <img src="images/Frame 19 (1).png" alt="player image">
+                    <h5>Arjun Erigaisi</h5>
+                    <p>FIDE Rating: 2782</p>
+                    <p>Age: 21</p>
+                </div>
+            </div>
+             <div class="chess-champions-grid">
+                <div class="champions-innerflex">
+                    <img src="images/Frame 19 (2).png" alt="player image">
+                    <h5>Praggnanandhaa</h5>
+                    <p>FIDE Rating: 2758</p>
+                    <p>Age: 19</p>
+                </div>
+                <div>
+                    <p class="mb-4">Achievements:</p>
+                    <p>Strong performances in the Superbet Chess Classic.</p>
+                    <p>Defeated top players like Nodirbek Abdusattorov.</p>
+                    <p>Recognized as one of the most promising young talents globally.</p>
+                </div>
+            </div>
+            <p>These players exemplify the rising prominence of Indian chess on 
+            the global stage, showcasing exceptional talent and dedication.
+            </p>
+        </div>        
+        <h2 class="text-center">Featured Tournaments</h2>
+        <h5 class="text-center">Compete in the Best. Rise to the Top.</h5>
+    </div>
+
+
+    <div id="sportsCarousel" class="carousel slide carousel-fade" data-bs-ride="carousel">
+        <div class="carousel-inner">
+              <div class="carousel-item active">
+                <div class="sports-slide">
+                    <img src="images/Chess_com%20-%20Play%20Chess%20Online%20-%20Free%20Games.jpeg" class="img-fluid" alt="Slide 1">
+                    <div>
+                    <h4>Blitz Chess Masters 2025</h4>
+                    <p><strong>Type:</strong> Online | Solo | Rapid Format</p>
+                    <p><strong>Date:</strong> June 15, 2025</p>
+                    <p><strong>Rounds:</strong> 6 Swiss System Rounds (5+0 blitz)</p>
+                    <p><strong>Eligibility:</strong> Open to all skill levels</p>
+                    <p><strong>Rewards:</strong> ₹15,000 Prize Pool + Digital Trophy + FIDE Points</p>
+                    <p><strong>Why Join:</strong> Compete with top-rated players and earn recognition</p>
+                    <a href="#" class="btn btn-primary">Join the Challenge</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="carousel-item">
+                <div class="sports-slide">
+                    <img src="images/Marathon Pictures _ Freepik.jpeg" alt="Slide 2" class="img-fluid">
+                    <div>
+                    <h4>Virtual Marathon Challenge 2025</h4>
+                    <p><strong>Type:</strong> Solo | Fitness & Endurance</p>
+                    <p><strong>Date:</strong> July 10 - July 20, 2025</p>
+                    <p><strong>Format:</strong> 5KM / 10KM / Half Marathon</p>
+                    <p><strong>Track:</strong> Any location - submit via GPS-enabled app</p>
+                    <p><strong>Rewards:</strong> E-Certificates, Finisher Medals & Leaderboard Features</p>
+                    <p><strong>Why Join:</strong> Run at your pace, from anywhere - and earn bragging rights!</p>
+                    <a href="#" class="btn btn-primary">Register Now</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="carousel-item">
+                <div class="sports-slide">
+                    <img src="images/quiz.jpeg" alt="Slide 3" class="img-fluid">
+                    <div>
+                        <h4>All-India Quiz Challenge</h4>
+                        <p><strong>Category:</strong>  Academics & Trivia</p>
+                        <p><strong>Date:</strong> July 5, 2025</p>
+                        <p><strong>Prizes:</strong> Cash Rewards + Certificates + “Quiz Master” Title</p>
+                        <p><strong>Format:</strong> Solo | Live Online Round</p>
+                        <a href="#" class="btn btn-primary">Register Now</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="carousel-item">
+                <div class="sports-slide">
+                    <img src="images/out-full2-min.gif" class="img-fluid" alt="Slide 4">
+                    <div>
+                        <h4>Solo Skill Games Championship</h4>
+                        <p><strong>Type:</strong> Online | Solo | Multi-Category</p>
+                        <p><strong>Date:</strong> Ongoing (Weekly Challenges)</p>
+                        <p><strong>Rounds:</strong> Sudoku, Speed Typing, Memory Match, Puzzle Solving</p>
+                        <p><strong>Rewards:</strong> Weekly Winners - Cash + Skill Badges + Hall of Fame</p>
+                        <p><strong>Why Join:</strong> Test your mental agility and top the solo leaderboard</p>
+                        <a href="#" class="btn btn-primary">Register Now</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    <button class="carousel-control-prev" type="button" data-bs-target="#testCarousel" data-bs-slide="prev">
+        <span class="carousel-control-prev-icon"></span>
+    </button>
+    <button class="carousel-control-next" type="button" data-bs-target="#testCarousel" data-bs-slide="next">
+        <span class="carousel-control-next-icon"></span>
+    </button>
+    </div>
+
+
+
+
+
+
+
+
+    
+    <footer>
+        <div class="footer-grid">
+            <div class="footer-flex">
+                <img src="images/logo.png" alt="Logo">
+            </div>
+        
+        <div class="footer-flex">        
+            <h4>Quick Access</h4>   
+            <a href="index.html">Home</a>
+            <a href="tournaments.html">Tournaments</a>
+            <a href="" data-bs-toggle="modal" data-bs-target="#pricingModal">Pricing</a>
+            <a href="about.html">About Us</a>
+        </div>
+        <div class="footer-flex">  
+            <h4>Stay Connected</h4>        
+            <a href="">Tournaments</a>
+            <a href="">Sports</a>
+            <a href="">Profile</a>
+        </div>
+      
+        <div class="footer-flex">
+            <h4>Contact Us:</h4>
+            <div class="contact-innerflex">
+                <img src="images/image 1.png" alt="icon">
+                <p>123 Gaming Arena Blvd,City, State, Zip Code, Country.</p>
+            </div>            
+           <div class="contact-innerflex">
+                <img src="images/image 2.png" alt="icon">
+                 <a href="">+91 9876543210</a>
+            </div>           
+            <div class="contact-innerflex">
+                <img src="images/image 3.png" alt="icon">
+                <a href="">support@yourpartystore.com</a>
+            </div>            
+            <h5>Follow us with</h5>
+            <div class="social-flex">
+                <a href="https://www.google.co.in/" target="_blank" ><img src="images/image 13.png" alt="Google"></a>
+                <a href="https://www.facebook.com/" target="_blank"><img src="images/image.png" alt="Meta"></a>
+                <a href="https://www.instagram.com/" target="_blank" ><img src="images/image 8.png" alt="Instagram"></a>
+                <a href="https://web.whatsapp.com/" target="_blank" ><img src="images/image 11.png" alt="Whatsapp"></a>
+                <a href="https://in.linkedin.com/" target="_blank" ><img src="images/image 9.png" alt="Linkedin"></a>
+            </div>                
+        </div>
+        </div> 
+    </footer>
+
+
+    <!-- Bootstrap Bundle with Popper -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="js/script.js"></script>
+
+</body>
+</html>

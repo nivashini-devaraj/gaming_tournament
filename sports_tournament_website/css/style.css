@@ -1,0 +1,734 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Roboto', sans-serif;
+}
+body{
+    background-color: #F4F5F7;
+}
+.nav-background{
+    background-color: #00FFF7;
+    
+}
+.nav-link:hover{
+    color: blue;
+}
+
+.nav-item .active{
+    color: blue !important;
+    text-decoration: underline;
+}
+.nav-link{
+    font-size: 1.2rem;
+    font-weight: bold;
+    color:white
+}
+.login-nav{
+    border: 1px solid black;
+    padding:0.5em;
+}
+.login-modal-wrapper{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap:1em;
+    width:100%;
+}
+@media (max-width: 768px) {
+.login-modal-wrapper{
+    flex-direction: column-reverse;
+}
+}
+.imagewrapper{
+    flex: 1;
+}
+.login-modal-wrapper-img{
+    width:100%;
+}
+.logindetails-wrapper{
+    flex:2
+}
+.line_singin { 
+    background-color: grey;
+    height: 2px;
+    flex: 1;
+}
+
+.sigin_linealign {
+    white-space: nowrap;
+    font-weight: 500;
+}
+.modal-header{
+    border:none;
+}
+.main-tabbuttons{
+    width: 100%;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    gap: 2rem;
+}
+.main-tabactive{
+    border-bottom: 2px solid #a057ff;
+}
+.login-form{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    width:100%;
+}
+@media (max-width: 768px) {
+    .login-form input{
+   width:100%
+}
+}
+@media (max-width: 768px) {
+.login-form form{
+   width:100%
+}
+}
+.login-form form{
+   width:80%
+}
+input{
+    margin:0.5rem;
+}
+.login-form-button{
+    width:100%;
+    margin-top:1rem;
+    margin-bottom: 1rem;
+}
+
+.sigin-form{
+    display: none;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    width:100%;
+}
+.sigin-form form{
+   width:60%;
+}
+@media (max-width: 768px) {
+    .sigin-form input{
+   width:100%
+}
+}
+@media (max-width: 768px) {
+.sigin-form form{
+   width:100%
+}
+}
+.forgot-password-align{
+    align-self: flex-end;
+}
+.othersigninoptions{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding:1em;
+    width:100%;
+}
+.pricingmodal-body{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    gap:1em;
+}
+.slideshow {
+    position: relative;
+    width: 100%;
+    overflow: hidden;
+    height:90vh;
+    
+}
+.mainslide {
+    position: absolute;
+    inset: 0;
+    opacity: 0;
+    transition: opacity 1s ease-in-out;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: white;
+    font-size: 2rem;  
+}
+
+.mainslide1 {
+    background: url("../images/download\ \(4\).jpeg");
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    padding: 1em;
+    animation: fade1 8s infinite;
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+}
+.mainslide2 {
+    background: url("../images/Marathon\ Pictures\ _\ Freepik.jpeg");
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    height:90vh;
+    animation: fade2 8s infinite;
+    display: flex;
+    justify-content: flex-start;
+    align-items: flex-end;
+    padding:5rem;
+}
+
+@keyframes fade1 {
+  0%, 40% { opacity: 1; z-index: 1; }
+  50%, 100% { opacity: 0; z-index: 0; }
+}
+@keyframes fade2 {
+  0%, 40% { opacity: 0; z-index: 0; }
+  50%, 90% { opacity: 1; z-index: 1; }
+  100% { opacity: 0; z-index: 0; }
+}
+.action-btn {
+    z-index: 10000;
+    position: absolute;
+    left: 2%;
+    top: 55%; 
+    transform: translate(-50%, 200px); 
+    border: none;
+    background-color: white;
+    position:absolute;
+    animation: buttonMove 8s infinite ease-in-out;
+}
+@keyframes buttonMove {
+  0%, 40% {
+    transform: translate(0, 70%);     
+  }
+  50%, 90% {
+    transform: translate(70%, 500%);  
+  }
+  100% {
+    transform: translate(0, 70%);      
+  }
+}
+
+@media (max-width: 600px) {
+  @keyframes buttonMove {
+  0%, 40% {
+    transform: translate(0, 70%);      
+  }
+    50%, 90% {
+      left: 70%;   
+      top: 90%; 
+    }
+    100% {
+      transform: translate(0, 70%);
+    }
+  }
+}
+.homepage-contentwrapper{
+    margin-top: 4em;
+    margin-bottom: 4em;
+}
+.black-border{
+    margin: 1em;
+    border: 1px solid black;
+    padding:1em;
+    width:98%;
+    text-align: center;
+}
+@media (max-width: 768px) {
+.black-border{
+    margin: 0.5em;
+    padding:0.1em;    
+}}
+.right-tournamentcontainer{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    gap:0.5em;
+    width:95%;
+    flex-wrap: wrap;
+    margin-top: 3em;
+}
+.right-tournamentitem{
+    width:250px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap:1em;
+}
+.tournament-details{
+    width:100%;
+    border-radius: 2em;
+    transition: transform 0.3s ease;
+}
+.tournament-details:hover{
+    transform: scale(1.1);
+    background-color: blue;
+}
+.tournament-details h4{
+    padding:1em;
+}
+.tournament-details img{
+    width:100%;
+    height:250px;
+    border-top-left-radius: 2em;
+    border-top-right-radius: 2em;
+}
+.rewards-container{
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+}
+
+@media (max-width: 768px) {
+.rewards-container{
+    grid-template-columns: 1fr;
+}
+}
+.place-text{
+    font-size: 1em;
+    text-decoration: underline;
+    text-align: left;
+}
+.rewards-container p{
+    font-size: 1em;
+    text-align: left;
+
+}
+.awards-contianer{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    margin:1em;
+}
+@media (max-width: 768px) {
+.awards-contianer{
+    flex-direction:column;
+}
+}
+.awards-contianer img{
+    border: 1px solid black;
+    border-radius: 2em;
+    width:300px;
+    height: 300px;
+}
+.chess-champions-container{
+    padding:1em;
+    position: relative;
+    z-index: 1;
+}
+.chess-champions-container::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: url("../images/download\ \(4\).jpeg") no-repeat center center/cover;
+    opacity: 0.5; 
+    z-index: -1; 
+}
+.chess-champions-container p{
+    font-size: 1.em;
+    font-weight: bold;
+}
+.chess-champions-grid{
+    display: grid;
+    grid-template-columns: 1fr 4fr;
+    margin:2em;
+    gap:2em;
+}
+@media (max-width: 768px) {
+.chess-champions-grid{
+    grid-template-columns: 1fr;
+}
+}
+.chess-champions-grid-reverse{
+    display: grid;
+    grid-template-columns: 4fr 1fr;
+    margin:2em;
+    gap:2em;
+}
+@media (max-width: 768px) {
+.chess-champions-grid-reverse{
+    grid-template-columns: 1fr;
+}
+}
+.champions-innerflex{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    background-color: burlywood;
+    border-radius: 2em;
+}
+.champions-innerflex img{
+    width:100%;
+    border-radius: 2em;
+}
+.sports-slide{
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    margin:2em;
+    gap:2em;
+}
+@media (max-width: 768px) {
+.sports-slide{
+    grid-template-columns: 1fr;
+}
+}
+
+.rewards-slide1{
+    background: radial-gradient(circle, #eeb6eb, #742297);
+    border-radius: 2em;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+    color: white;
+    
+}
+.rewards-slide-img{
+    width:50%;
+}
+.rewards-medal{
+    position: absolute;
+    right:0;
+    top:40%;
+    width:200px;
+}
+.rewards-slide2{
+    background: radial-gradient(circle, #b6a3d4, #320974);
+    border-radius: 2em;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+    color: white;
+
+}
+.rewards-slide3{
+    background: radial-gradient(circle, #c78787, #7c1010);
+    border-radius: 2em;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+    color: white;
+}
+
+
+footer{
+     background-color: #FF00A6;
+}
+.footer-grid{   
+    display: grid;
+    grid-template-columns: repeat(4,1fr);
+    gap:1em;
+    padding: 1em;
+}
+@media (max-width: 768px) {
+    .footer-grid{
+    grid-template-columns:1fr;
+    place-items: center;
+}}
+@media (min-width: 769px) and (max-width:1024px) {
+    .footer-grid{
+    grid-template-columns:1fr 1fr;
+    place-items: center;
+}}
+footer a{
+    text-decoration: none;
+    color: black;
+}
+footer p{
+    margin-bottom: 0;
+}
+.footer-flex{
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    align-items: flex-start;
+    gap: 0.5em;
+}
+@media (max-width: 768px) {
+.footer-flex{
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+}
+@media (min-width: 769px) and (max-width:1024px) {
+.footer-flex{
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+}
+.social-flex{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    gap:0.5em;
+    width:100%;
+}
+.footer-flex h4{
+    text-decoration: underline;
+}
+.contact-innerflex{
+    display: flex;
+    align-items: flex-start;
+    width:100%;
+}
+
+
+/* About.html */
+.about-wrapper{
+    padding:2em;
+}
+.about-wrapper p{
+    margin:1em;
+    font-size: 1.3em;
+}
+.about-wrapper li{
+    font-size: 1.3em;
+}
+.about-wrapper h4{
+    margin:1em;
+}
+.about-wrapper img{
+    border-radius: 1em;
+}
+.about-featurescontainer{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    gap:0.5em;
+    width:100%;
+    flex-wrap: wrap;
+}
+.about-featurescontainer img{
+    width: 400px;
+    height:400px;
+}
+.about-imagecontainer{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.about-imagecontainer img{
+    width:90%;
+}
+/* Tournament.html */
+
+.tournament-wrapper{
+    margin:2em;
+
+}
+.tournaments-container{
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    flex-wrap: wrap;
+    margin-bottom: 5em;
+}
+.sports-category{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    gap: 1em;
+    width: 350px;
+    padding: 1em;
+    text-align: center;
+}
+.sports-category img{
+    border-radius: 2em;
+    width:90%;
+}
+.sports-category:hover{
+    background-color: burlywood;
+    border-radius: 2em;
+}
+a{
+    text-decoration: none;
+    color: black;
+}
+.upcoming-tournaments-container{
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    flex-wrap: wrap;
+}
+.upcoming-tournaments{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    gap: 1em;
+    width: 300px;
+    padding: 1em;
+    text-align: center;
+}
+.upcoming-tournaments img{
+    border-radius: 2em;
+    width:90%;
+    height:250px;
+}
+/* Chess.html */
+.chessmain-wrapper{
+    margin:2em;
+    display: flex;
+    justify-content: flex-start;
+    align-items: flex-start;
+    flex-direction: column;
+    gap:2em;
+    width:90%;
+}
+.chessdetailscontainer{
+    display: flex;
+    justify-content: flex-start;
+    align-items: flex-start;
+    gap:5em;
+}
+@media (max-width: 768px) {
+.chessdetailscontainer{
+    flex-direction: column;
+}
+}
+@media (max-width: 768px) {
+    .chessdetailscontainerimg{
+        width:100% !important;
+    }
+}
+.chessdetailscontainerimg{
+    width:20%;
+}
+.otherdetailscontainer{
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    width:100%;
+}
+@media (max-width: 768px) {
+.otherdetailscontainer{
+    flex-direction: column;
+}
+}
+.btn-container{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width:100%;
+}
+/* register.html */
+
+.register-wrapper{
+    margin: 2em;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    gap:3em;
+}
+.align-left-item{
+    align-self: flex-start;
+}
+.games-container{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin:1em;
+    width:100%;
+    flex-wrap: wrap;
+}
+.games-container-items{
+    width: 400px;
+    
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    gap:1em;
+}
+.games-container-items-img{
+    width: 90%;
+    height:350px;
+    border-radius: 2em;
+}
+
+/* Player-Profile */
+
+.verticalline{
+    background-color: gray;
+    width:98vw;
+    height:2px;
+}
+.profile-container{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    margin:2em;
+    gap:0.8em;
+}
+.form-container{
+      display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    margin:2em;
+    width:50%;
+}
+@media (max-width: 768px) {
+.form-container{
+    width:90%;
+}
+}
+.form-container label{
+    align-self: flex-start;
+}
+.form-container-button{
+    width:90% !important;
+    margin:2em;
+}
+/* Profileadded */
+.profileadded-container{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    margin:2em;
+    gap:2em;
+}
+/* Payment successful */
+
+.transaction-success-container{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    margin:2em;
+}
+.transaction-image{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    background-color: White;
+    padding: 3em;
+    margin:1em;
+    gap:1em;
+}
+.transaction-image h4{
+    color: gray;
+}
+
+
